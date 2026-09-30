@@ -1,5 +1,3 @@
-# Dossier
-
 Dossier copies your World of Warcraft Forever character into text you can paste into an AI chat. Type `/dossier`, press **Create Export**, and paste. ChatGPT, Claude, Gemini, Cursor, or any other assistant can then see your level, zone, gold, gear, bags, bank, professions, quests, talents, spells, kills, and how the last few sessions went.
 
 Dossier is for World of Warcraft Forever. It needs no other addon. Everything in the report comes from the game and from Dossier itself.
